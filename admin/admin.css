@@ -1,0 +1,140 @@
+.indikator {
+	color: transparent;
+	}
+/* redaktør */
+.indikator.status9 {
+	background-color: black !important;
+	}
+
+
+/* eksternt prekvalifisert */
+.indikator.status4 {
+	background-color: #0cea87 !important;
+	}
+/* godkjent */
+.indikator.status2 {
+	background-color: green !important;
+	}
+/* bekreftet */
+.indikator.status1 {
+	background-color: blue !important;
+	}
+/* registrert */
+.indikator.status0 {
+	background-color: yellow !important;
+	}
+/* avvist */
+.indikator.status-2 {
+	background-color: red !important;
+	}
+/* avvist */
+.indikator.status-1 {
+	background-color: red !important;
+	}
+
+.st_0 {
+	font-weight: bold;
+	color: #777777;
+	font-family: "Futura", "Arial", "Sans-serif";
+	}
+.st_1 {
+	font-weight: bold;
+	color: #000000;
+	font-family: "Futura", "Arial", "Sans-serif";
+	}	
+
+
+/* Toggle-felter */
+TD.tg_1 {
+	background: radial-gradient(circle at center, #1e931c 0%,#1e931c 12px,#ffffff 13px); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+	color: transparent;
+	}
+TD.tg_0, TD.aktiv0, TD.st0 {
+	background: radial-gradient(circle at center, #db2b2b 0%,#db2b2b 12px,#ffffff 13px); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+	color: transparent;
+	}
+
+
+
+
+.runding {
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	border-radius: 1em;
+	margin: 0 .2em 0 1em;
+	}
+
+/* Editvindu */
+#editwindow {
+  background: #fff;
+  background: -moz-linear-gradient(top, #dedede 0%, #ffffff 100%);
+  background: -webkit-linear-gradient(top, #dedede 0%, #ffffff 100%);
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(0, #dedede), color-stop(1, #ffffff));
+  background: -o-linear-gradient(top, #dedede 0%, #ffffff 100%);
+  background: -ms-linear-gradient(top, #dedede 0%, #ffffff 100%);
+  background: linear-gradient(top, #dedede 0%, #ffffff 100%);
+  margin: 0 auto;
+  width: 310px;
+  padding: 10px 5px 10px 5px;
+  text-align: center;
+  position: absolute;
+  box-shadow: rgba(0, 0, 0, 0.3) 2px 2px 2px ;
+  border-radius: 10px;
+  display: none;
+  z-index: 999;
+}
+
+#editwindow:after {
+  content: "";
+  position: absolute;
+  box-shadow: rgba(0, 0, 0, 0.3) 2px 2px 2px ;
+  -moz-transform: rotate(45deg);
+  -webkit-transform: rotate(45deg);
+  bottom: -10px;
+  left: 50px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent #FFF #FFF transparent;
+  z-index: 998;
+}
+
+#editfelt {
+	width: 300px;
+	background-color: transparent;
+	font-size: 1em;
+	border: 0;
+	border-color: transparent;
+	margin-left: 2em;
+	}
+#editfelt:focus {
+	outline: none;
+	}
+#lukkefelt {
+	width: 1.5em;
+	height: 1.5em;
+	line-height: 1.5em;
+	border-radius: 1em;
+	background-color: red;
+	color: #ffffff;
+	font-weight: bold;
+	position: absolute;
+	left: .5em;
+	top: .5em;
+	font-family: "Arial";
+	}
+#submitfelt {
+	width: 1.5em;
+	height: 1.5em;
+	line-height: 1.5em;
+	border-radius: 1em;
+	background-color: green;
+	color: #ffffff;
+	font-weight: bold;
+	position: absolute;
+	right: .5em;
+	top: .5em;
+	}
+#submitfelt.aktivert {
+	background-color: red;
+	}
