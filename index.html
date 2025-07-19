@@ -1,60 +1,98 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
+    <meta charset="UTF-8">
 </head>
 <body bgcolor="#000000">
 <div id="stage" style="display:none">
-<div id="matte"></div>
-<div id="logo"></div>
-<div id="triggers"><div id="scoretrigger"></div><div id="usertrigger"></div><!--<div id="abouttrigger">!</div>--><div id="helptrigger">?</div></div>
-<div id="help" class="modal">
-<h3>Triads Play</h3>
-<p>You’re given 9 words or phrases called “cues.”  Find 3 that share a common key, to form a 3-part Triad.  A Triad’s key is a single stand-alone word uniquely shared by the 3 cues.  Solve all three Triads and win the game – proof of your lateral thinking skills! 
-<p>Here’s an example.  These cues would appear as part of a set of nine.<br>
-<b>SECOND&nbsp;&nbsp;&nbsp;POKER&nbsp;&nbsp;&nbsp;SHAKE</b><br>
-Linked with the key <b>HAND</b>, we get <b>SECOND-HAND</b>, <b>POKER HAND</b>, and <b>HANDSHAKE</b>.
+    <div id="matte"></div>
+    <div id="logo"></div>
+    <div id="triggers">
+        <div id="scoretrigger"></div>
+        <div id="usertrigger"></div><!--<div id="abouttrigger">!</div>-->
+        <div id="helptrigger">?</div>
+    </div>
+    <div id="help" class="modal">
+        <h3>Triads Play</h3>
+        <p>You’re given 9 words or phrases called “cues.” Find 3 that share a common key, to form a 3-part Triad. A Triad’s key is a single stand-alone word uniquely shared by the 3 cues. Solve all
+            three Triads and win the game – proof of your lateral thinking skills!
+        <p>Here’s an example. These cues would appear as part of a set of nine.<br>
+            <b>SECOND&nbsp;&nbsp;&nbsp;POKER&nbsp;&nbsp;&nbsp;SHAKE</b><br>
+            Linked with the key <b>HAND</b>, we get <b>SECOND-HAND</b>, <b>POKER HAND</b>, and <b>HANDSHAKE</b>.
 
-<p>Cues can be compound or hyphenated words, sometimes even famous names, places, and everyday phrases.  Keys (solutions) are always one word only.  Some are easy, some not.  Take your time.
-
-
-<h3>Hints and Misses</h3>
-<p>You have three guesses and two hints (optional).  Miss a guess, use a turn.  Take a hint, use a turn.
-
-<p><span class="tries">&#9651</span> = turns remaining, 🛟 = get a hint
-<p>With 9 or 6 cues shown, a hint highlights a Triad.  When 3 cues remain a hint shows the key’s first letter.
-
-<h3>Scoring</h3>
-<p>Every Triad game is scored, tallied, and averaged for you, using this point system.  
-<table><tr><td>Outcome</td><td>Points</td></tr>
-<tr><td>A perfect score.  No misses, no hints</td><td>10 </td></tr>
-<tr><td>Success, but with either 1 miss or 1 hint </td><td> 8</td></tr>
-<tr><td>Success, with 2 misses and/or hints</td><td>6</td></tr>
-<tr><td>Got 2 out of 3, just couldn’t get that last one</td><td>4</td></tr>
-<tr><td>Got 1 Triad but couldn’t get the other 2</td><td>2</td></tr>
-<tr><td>Went down in flames.  No success at all</td><td>0</td></tr></table>
+        <p>Cues can be compound or hyphenated words, sometimes even famous names, places, and everyday phrases. Keys (solutions) are always one word only. Some are easy, some not. Take your time.
 
 
-<h3>Your Account</h3>
-<p>Triads has no enrollment, so you never need to login or reveal anything about yourself.  You’re given a silly name on your first visit (you can change it below), and that ‘cookie’ tracks your wins and losses.  You can see your cookie if you click your name; use it on a second device to continue to play as “you.”
+        <h3>Hints and Misses</h3>
+        <p>You have three guesses and two hints (optional). Miss a guess, use a turn. Take a hint, use a turn.
+
+        <p><span class="tries">&#9651</span> = turns remaining, 🛟 = get a hint
+        <p>With 9 or 6 cues shown, a hint highlights a Triad. When 3 cues remain a hint shows the key’s first letter.
+
+        <h3>Scoring</h3>
+        <p>Every Triad game is scored, tallied, and averaged for you, using this point system.
+        <table>
+            <tr>
+                <td>Outcome</td>
+                <td>Points</td>
+            </tr>
+            <tr>
+                <td>A perfect score. No misses, no hints</td>
+                <td>10</td>
+            </tr>
+            <tr>
+                <td>Success, but with either 1 miss or 1 hint</td>
+                <td> 8</td>
+            </tr>
+            <tr>
+                <td>Success, with 2 misses and/or hints</td>
+                <td>6</td>
+            </tr>
+            <tr>
+                <td>Got 2 out of 3, just couldn’t get that last one</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>Got 1 Triad but couldn’t get the other 2</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>Went down in flames. No success at all</td>
+                <td>0</td>
+            </tr>
+        </table>
 
 
-<h3>Submissions</h3>
-<p>Be a part of Triads!  We welcome your contributions to add to our database, so get creative. Send to: <a href="mailto:ideas@gametrix.com">ideas@gametrix.com</a> 
-<p>We also appreciate your suggestions for improving the game.  This includes which Triads you found too easy, too difficult, or too wacko. We’re listening.  Let’s make Triads fun for everyone!
-<!--<p><button class="okbutton">OK</button>--></div>
-<div id="about" class="modal">About text goes here<br style="clear:both;"><!--<p><button class="okbutton">OK</button>--></div>
-<div id="user" class="modal">User info goes here</div>
-<div id="final" class="modal">And what is the common word?<br style="clear:both;"><div id="innerFinal"></div></div>
-<div id="hintwindow" class="modal"></div>
-<div id="endscreen" class="modal"><div class="before"></div><div class="after"></div><div class="before" style="margin-left:20rem;"></div><div class="after" style="margin-left:20rem;"></div></div>
-<div id="playbutton" class="modal">Play Triads</div>
-<div id="play"></div>
-<div id="hint">🛟</div>
-<div id="tries"><span id="try1">&#9651;</span><span id="try2">&#9651;</span><span id="try3">&#9651;</span></div>
-<div id="solutions"></div>
+        <h3>Your Account</h3>
+        <p>Triads has no enrollment, so you never need to login or reveal anything about yourself. You’re given a silly name on your first visit (you can change it below), and that ‘cookie’ tracks
+            your wins and losses. You can see your cookie if you click your name; use it on a second device to continue to play as “you.”
+
+
+        <h3>Submissions</h3>
+        <p>Be a part of Triads! We welcome your contributions to add to our database, so get creative. Send to: <a href="mailto:ideas@gametrix.com">ideas@gametrix.com</a>
+        <p>We also appreciate your suggestions for improving the game. This includes which Triads you found too easy, too difficult, or too wacko. We’re listening. Let’s make Triads fun for everyone!
+            <!--<p><button class="okbutton">OK</button>--></div>
+    <div id="about" class="modal">About text goes here<br style="clear:both;"><!--<p><button class="okbutton">OK</button>--></div>
+    <div id="user" class="modal">User info goes here</div>
+    <div id="final" class="modal">And what is the common word?<br style="clear:both;">
+        <div id="innerFinal"></div>
+    </div>
+    <div id="hintwindow" class="modal"></div>
+    <div id="endscreen" class="modal">
+        <div class="before"></div>
+        <div class="after"></div>
+        <div class="before" style="margin-left:20rem;"></div>
+        <div class="after" style="margin-left:20rem;"></div>
+    </div>
+    <div id="playbutton" class="modal">Play Triads</div>
+    <div id="play"></div>
+    <div id="hint">🛟</div>
+    <div id="tries"><span id="try1">&#9651;</span><span id="try2">&#9651;</span><span id="try3">&#9651;</span></div>
+    <div id="solutions"></div>
 </div>
-<div id="overlay"><div class="before"></div><div class="after"></div>
+<div id="overlay">
+    <div class="before"></div>
+    <div class="after"></div>
 </div>
 <div id="message"></div>
 <script src="triads.js"></script>
