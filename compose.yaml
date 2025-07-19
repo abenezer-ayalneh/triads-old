@@ -1,0 +1,22 @@
+services:
+  nginx:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    container_name: triads_nginx
+    ports:
+      - "8080:80"      # Expose NGINX on port 8080
+    volumes:
+      - .:/var/www/html  # Mount entire project root to /var/www/html
+    depends_on:
+      - db
+
+  db:
+    image: postgres:15
+    container_name: triads_db
+    environment:
+      POSTGRES_DB: gametrix_triads
+      POSTGRES_USER: gametrix
+      POSTGRES_PASSWORD: MentoMeter
+    ports:
+      - "5432:5432"
