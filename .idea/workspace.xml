@@ -4,9 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="84051599-4f4e-48ca-912f-a1d17ce358d8" name="Changes" comment="chore: setup docker for hosting purpose">
+    <list default="true" id="84051599-4f4e-48ca-912f-a1d17ce358d8" name="Changes" comment="chore: add a readme file">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/triads.js" beforeDir="false" afterPath="$PROJECT_DIR$/triads.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/triads.170524.sql" beforeDir="false" afterPath="$PROJECT_DIR$/admin/triads.170524.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/get.cgi" beforeDir="false" afterPath="$PROJECT_DIR$/get.cgi" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/nginx.conf" beforeDir="false" afterPath="$PROJECT_DIR$/nginx.conf" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,20 +32,41 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JavaScript Debug.Debug index.executor": "Debug",
+    "JavaScript Debug.index.html.executor": "Debug",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Node.js.triads.js.executor": "Debug",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "dev",
     "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/Users/abeni/Documents/MyFiles/projects/upwork/triads/triads",
+    "last_opened_file_path": "/Users/abeni/Documents/MyFiles/projects/upwork/triads/triads/admin",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propDebugger"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
+    ],
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "TEXT"
+    ]
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/admin" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Debug index" type="JavascriptDebugType" uri="http://localhost:8080" useFirstLineBreakpoints="true">
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -57,7 +82,7 @@
       <option name="presentableId" value="Default" />
       <updated>1752722048623</updated>
       <workItem from="1752722049807" duration="6702000" />
-      <workItem from="1752927674237" duration="3617000" />
+      <workItem from="1752927674237" duration="15680000" />
     </task>
     <task id="LOCAL-00001" summary="chore: setup docker for hosting purpose">
       <option name="closed" value="true" />
@@ -67,14 +92,55 @@
       <option name="project" value="LOCAL" />
       <updated>1752930319750</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="chore: format the index files">
+      <option name="closed" value="true" />
+      <created>1752931583455</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1752931583455</updated>
+    </task>
+    <task id="LOCAL-00003" summary="chore: add a readme file">
+      <option name="closed" value="true" />
+      <created>1752933916855</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1752933916855</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="chore: setup docker for hosting purpose" />
-    <option name="LAST_COMMIT_MESSAGE" value="chore: setup docker for hosting purpose" />
+    <MESSAGE value="chore: format the index files" />
+    <MESSAGE value="chore: add a readme file" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: add a readme file" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/triads.js</url>
+          <line>200</line>
+          <properties lambdaOrdinal="-1" />
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

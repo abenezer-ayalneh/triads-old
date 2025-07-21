@@ -2,7 +2,7 @@
 
 # BACKOFFICE - TRIADS
 
-use cPanelUserConfig;
+#use cPanelUserConfig;  # Not needed in Docker environment
 use utf8;
 use CGI;
 use JSON;
@@ -14,7 +14,7 @@ use HTML::Entities;
 #my $KKdbuser = "triads";
 #my $KKdbpass = "triads";
 
-my $KKdb     = "dbi:Pg:dbname=gametrix_triads";
+my $KKdb     = "dbi:Pg:dbname=gametrix_triads;host=triads_db;port=5432";
 my $KKdbuser = "gametrix";
 my $KKdbpass = "MentoMeter";
 

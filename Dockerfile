@@ -20,11 +20,19 @@ COPY nginx.conf /etc/nginx/nginx.conf
 WORKDIR /var/www/html
 COPY . ./
 
-# Ensure scripts in the html folder are executable
-RUN chmod +x /var/www/html/*
+# Ensure CGI scripts are executable
+RUN chmod +x /var/www/html/*.cgi
 
 # Expose port 80 for HTTP
 EXPOSE 80
 
+# Create startup script
+RUN echo '#!/bin/bash' > /start.sh && \
+    echo 'spawn-fcgi -s /var/run/fcgiwrap.socket -U www-data -G www-data /usr/sbin/fcgiwrap' >> /start.sh && \
+    echo 'sleep 1' >> /start.sh && \
+    echo 'chmod 666 /var/run/fcgiwrap.socket' >> /start.sh && \
+    echo 'nginx -g "daemon off;"' >> /start.sh && \
+    chmod +x /start.sh
+
 # Start nginx and fcgiwrap
-CMD ["/bin/bash", "-c", "spawn-fcgi -s /var/run/fcgiwrap.socket -U www-data -G www-data /usr/sbin/fcgiwrap && nginx -g 'daemon off;'"]
+CMD ["/start.sh"]
